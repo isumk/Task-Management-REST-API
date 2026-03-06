@@ -6,6 +6,19 @@
 <textarea name="description" placeholder="Task description"></textarea>
 <button type="submit">Add Task</button>
 </form>
+<!-- filtering tasks by status -->
+<form method="GET" action="/tasks">
+<select name="status">
+
+<option value="">All</option>
+<option value="pending">Pending</option>
+<option value="completed">Completed</option>
+
+</select>
+
+<button>Filter</button>
+
+</form>
 
 <hr>
 
