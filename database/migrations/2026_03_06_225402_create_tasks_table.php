@@ -11,10 +11,15 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('tasks', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
-        });
+       Schema::create('tasks', function (Blueprint $table) {
+             $table->id();
+             $table->foreignId('user_id')->constrained()->cascadeOnDelete();
+             $table->string('title');
+             $table->text('description')->nullable();
+             $table->enum('status',['pending','completed'])->default('pending');
+             $table->timestamps();
+             $table->softDeletes();
+    });
     }
 
     /**
