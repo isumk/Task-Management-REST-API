@@ -10,9 +10,18 @@ class TaskController extends Controller
     /**
      * Display a listing of the resource.
      */
-    public function index()
+    //Show Tasks (with filtering + pagination)
+    public function index(Request $request)
     {
-        //
+        $query = Task::where('user_id', auth()->id());
+
+        if ($request->status) {
+            $query->where('status', $request->status);
+        }
+
+        $tasks = $query->latest()->paginate(5);
+
+        return view('tasks.index', compact('tasks'));
     }
 
     /**
@@ -26,9 +35,20 @@ class TaskController extends Controller
     /**
      * Store a newly created resource in storage.
      */
+    //Create Task
     public function store(Request $request)
     {
-        //
+        $request->validate([
+            'title' => 'required|max:255'
+        ]);
+
+        Task::create([
+            'user_id' => auth()->id(),
+            'title' => $request->title,
+            'description' => $request->description
+        ]);
+
+        return redirect()->back();
     }
 
     /**
@@ -50,16 +70,26 @@ class TaskController extends Controller
     /**
      * Update the specified resource in storage.
      */
+    //update task (mark as completed or update details)
     public function update(Request $request, Task $task)
     {
-        //
+        $task->update([
+            'title'=>$request->title,
+            'description'=>$request->description,
+            'status'=>$request->status
+        ]);
+
+        return redirect()->back();
     }
 
     /**
      * Remove the specified resource from storage.
      */
+    //delete task
     public function destroy(Task $task)
     {
-        //
+        $task->delete();
+
+        return redirect()->back();
     }
 }
