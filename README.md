@@ -27,11 +27,14 @@ A web-based **Task Management System** built with **Laravel** and **TailwindCSS*
 ## Screenshots
 
 ### Landing Page
-![Landing Page](screenshots/welcome page.png)
+(screenshots/<img width="1366" height="684" alt="welcome page" src="https://github.com/user-attachments/assets/966a4730-b26c-43ed-b287-3aa5a6a712af" />
+)
+
 
 
 ### Task Manager
-![Task Manager](screenshots/Task Manager.png)
+(screenshots/<img width="1366" height="728" alt="Task Manager" src="https://github.com/user-attachments/assets/8291ae10-2355-41e7-8c7e-38241cae629c" />
+
 
 ---
 
