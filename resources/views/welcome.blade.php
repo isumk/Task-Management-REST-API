@@ -10,27 +10,27 @@
 
 </head>
 
-<body class="min-h-screen bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center">
+<body class="min-h-screen bg-gradient-to-br from-blue-600 to-blue-400 flex items-center justify-center">
 
-<div class="backdrop-blur-lg bg-white/20 border border-white/30 shadow-2xl rounded-2xl p-12 text-center max-w-xl w-full">
+<div class="backdrop-blur-lg bg-white/90 border border-blue-200 shadow-2xl rounded-2xl p-12 text-center max-w-xl w-full">
 
-<h1 class="text-5xl font-bold text-white mb-6">
+<h1 class="text-5xl font-bold text-blue-700 mb-6">
 Task Management System
 </h1>
 
-<p class="text-white/80 text-lg mb-10">
+<p class="text-blue-600 text-lg mb-10">
 Organize your tasks, boost productivity, and manage your workflow effortlessly.
 </p>
 
 <div class="flex justify-center gap-6">
 
 <a href="{{ route('login') }}"
-class="px-8 py-3 bg-white text-indigo-600 font-semibold rounded-lg shadow-lg hover:scale-105 transition">
+class="px-8 py-3 bg-blue-600 text-white font-semibold rounded-lg shadow-lg hover:bg-blue-700 hover:scale-105 transition">
 Login
 </a>
 
 <a href="{{ route('register') }}"
-class="px-8 py-3 bg-indigo-600 text-white font-semibold rounded-lg shadow-lg hover:bg-indigo-700 hover:scale-105 transition">
+class="px-8 py-3 bg-white text-blue-600 border border-blue-600 font-semibold rounded-lg shadow-lg hover:bg-blue-50 hover:scale-105 transition">
 Register
 </a>
 
