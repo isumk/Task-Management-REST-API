@@ -27,14 +27,11 @@ A web-based **Task Management System** built with **Laravel** and **TailwindCSS*
 ## Screenshots
 
 ### Landing Page
-![Landing Page](screenshots/landing.png)
+![Landing Page](screenshots/welcome page.png)
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
-*Text under “You're logged in!”: “Click on the Task Manager tab on the navigation bar to use the task manager.”*
 
 ### Task Manager
-![Task Manager](screenshots/tasks.png)
+![Task Manager](screenshots/Task Manager.png)
 
 ---
 
@@ -61,6 +58,7 @@ cd task-manager
 composer install
 ```
 **Install Node dependencies**
+note** after this command leave the terminal as is and use new terminal for the other commands
 ```bash
 npm install
 ````
@@ -92,6 +90,8 @@ npm run dev
 ```bash
 php artisan serve
 ````
+
+then simply click and 
 Visit the app at http://127.0.0.1:8000.
 ---
 #**Usage**
@@ -111,3 +111,16 @@ Visit the app at http://127.0.0.1:8000.
 7.Filter tasks: Use the dropdown above the task list to view All, Pending, or Completed tasks.
 
 8.Pagination is available if there are many tasks.
+
+
+--
+License
+
+This project is licensed under the MIT License. You are free to use and modify it for educational purposes.
+
+--
+Credits
+
+Built with ❤️ using Laravel, PHP, and TailwindCSS
+
+Inspired by modern task management apps
