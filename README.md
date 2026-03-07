@@ -53,7 +53,7 @@ A web-based **Task Management System** built with **Laravel** and **TailwindCSS*
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/task-manager.git
+git clone https://github.com/isumk/Task-Management-REST-API.git
 cd task-manager
 ```
 2. **Install PHP dependencies**
